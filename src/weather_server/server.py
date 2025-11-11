@@ -198,6 +198,10 @@ async def get_weather_forecast(
     except Exception as e:
         raise Exception(f"获取天气预报信息时发生错误：{str(e)}")
 
+def main():
+    """Main entry point for the MCP server."""
+    server.run()
+
 # 运行服务器
 if __name__ == "__main__":
-    server.run()
+    main()
